@@ -54,31 +54,39 @@ const projects = [
   {
     title: "BMI Calculator",
     description:
-      "A simple, responsive web app that calculates a user's Body Mass Index from height and weight, and instantly classifies it as Underweight, Normal, Overweight, or Obese.",
+      "A simple, responsive web app that calculates body mass index from height and weight and instantly classifies the result as underweight, normal, overweight, or obese.",
     tech: ["HTML5", "CSS3", "JavaScript (ES6)"],
     github: "https://github.com/Prince8031/BMI-Calculator",
-    live: "",
+    live: "https://bmi-calculator.vercel.app/",
   },
   {
     title: "Dynamic Random Image Generator",
     description:
-      "A web app that dynamically fetches and renders a random image on every click, built for fast, engaging one-click interaction.",
+      "A web app that dynamically fetches and renders a random image on every click, built for fast, engaging one-click interaction and visual exploration.",
     tech: ["HTML5", "CSS3", "JavaScript (ES6)"],
     github: "https://github.com/Prince8031/random-image-generator",
-    live: "",
+    live: "https://dynamic-random-image-generator.vercel.app/",
+  },
+  {
+    title: "Clock",
+    description:
+      "A polished digital clock experience with a modern interface, real-time updates, and smooth visuals for quick everyday use.",
+    tech: ["HTML5", "CSS3", "JavaScript (ES6)"],
+    github: "https://github.com/Prince8031/clock.git",
+    live: "https://clock-rho-orcin.vercel.app/",
   },
   {
     title: "E-Commerce Website",
     description:
-      "A responsive multi-page web application with product listing and cart functionality, optimized for smooth user navigation.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    github: "",
-    live: "",
+      "A full-stack modern e-commerce platform built with Next.js, React, TypeScript, Tailwind CSS, Shadcn UI, MongoDB, JWT, and Cloudinary, featuring product listing, details, categories, brands, search, filters, wishlist, cart, checkout, reviews, coupons, order management, and an admin dashboard.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Shadcn UI", "MongoDB", "JWT", "Cloudinary"],
+    github: "https://github.com/Prince8031/Prince-shoes-and-general-store.git",
+    live: "https://prince-shoes-and-general-store.vercel.app/",
   },
   {
     title: "Course Coverage Monitoring System",
     description:
-      "A modular C++ system using OOP and file handling to track and monitor course coverage.",
+      "A modular C++ system using object-oriented programming and file handling to track and monitor course coverage efficiently.",
     tech: ["C++", "OOP", "File Handling"],
     github: "",
     live: "",
