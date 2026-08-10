@@ -128,7 +128,7 @@ export function Hero() {
           </FloatingBadge>
 
           <FloatingBadge className="bottom-3 right-0 sm:bottom-6 lg:-right-6 lg:bottom-10">
-           <span className="text-accent "> 10+ Projects</span>
+           <span className="text-accent "> 13+ Projects</span>
           </FloatingBadge>
 
           <div

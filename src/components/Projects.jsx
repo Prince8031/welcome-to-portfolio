@@ -4,6 +4,30 @@ import { Section } from "./Section";
 
 const projects = [
   {
+    title: "Course Coverage Monitoring System",
+    description:
+      "A web-based academic monitoring application built with Google Apps Script, Google Sheets, and HTML/CSS/JavaScript to track syllabus progress, monitor teacher topic completion, and provide real-time dashboards for administrators, teachers, and students.",
+    tech: ["Google Apps Script", "Google Sheets", "HTML5", "CSS3", "JavaScript"],
+    github: "https://github.com/Prince8031/Course-Coverage-Monitoring-System",
+    live: "https://script.google.com/macros/s/AKfycbxJv6kM-H5XKcYkDPRB39w-Ra3uklgL4jUyWLIjDwc/dev",
+  },
+  {
+    title: "NIVORA Food Ordering Platform",
+    description:
+      "A modern food ordering and delivery web app built with PHP and Firebase, featuring a responsive customer experience and an admin dashboard for managing restaurants, dishes, and orders.",
+    tech: ["PHP", "Firebase", "HTML5", "CSS3", "JavaScript"],
+    github: "https://github.com/Prince8031/Nivora-Food-",
+    live: "https://nivora.infinityfree.me/",
+  },
+  {
+    title: "Railvixo",
+    description:
+      "A real-time railway journey intelligence platform with live train tracking, interactive route maps, travel analytics, weather insights, elevation data, and smart travel recommendations.",
+    tech: ["React", "JavaScript", "APIs", "Live Tracking"],
+    github: "https://github.com/Prince8031/Railvixo",
+    live: "https://railvixo.vercel.app/",
+  },
+  {
     title: "UPI Fraud Detection System",
     description:
       "A full-stack web application that detects fraudulent UPI transactions in real time using machine learning — analyzes transaction behavior, assigns a fraud risk score (0–100), and displays results through a live, interactive dashboard.",
@@ -82,14 +106,6 @@ const projects = [
     tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Shadcn UI", "MongoDB", "JWT", "Cloudinary"],
     github: "https://github.com/Prince8031/Prince-shoes-and-general-store.git",
     live: "https://prince-shoes-and-general-store.vercel.app/",
-  },
-  {
-    title: "Course Coverage Monitoring System",
-    description:
-      "A modular C++ system using object-oriented programming and file handling to track and monitor course coverage efficiently.",
-    tech: ["C++", "OOP", "File Handling"],
-    github: "",
-    live: "",
   },
 ];
 

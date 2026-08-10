@@ -20,7 +20,7 @@ export function About() {
           </p>
 
           <div className="mt-6 grid grid-cols-3 gap-4 text-center">
-            <Stat n="10+" l="Projects" />
+            <Stat n="13+" l="Projects" />
             <Stat n="2+" l="Internships" />
             <Stat n="6" l="Certifications" />
           </div>
