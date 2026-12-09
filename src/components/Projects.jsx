@@ -4,6 +4,38 @@ import { Section } from "./Section";
 
 const projects = [
   {
+    title: "BEU CONNECT",
+    description:
+      "A public academic resource portal for Bihar Engineering University (BEU) students, featuring engineering notes, study material, online quizzes, and an AI generator.",
+    tech: ["React", "TypeScript", "Vite", "Google Apps Script"],
+    github: "https://github.com/Prince8031/beu-connect.git",
+    live: "https://beu-connect.onrender.com/",
+  },
+  {
+    title: "Smart Mess Management System",
+    description:
+      "A full-stack web application designed to automate mess operations, featuring student attendance tracking, meal management, and digital record-keeping with fallback support.",
+    tech: ["TypeScript", "React", "Node.js", "Vite"],
+    github: "https://github.com/Prince8031/smart-mess-management-system.git",
+    live: "https://smart-mess-management-system-brown.vercel.app/",
+  },
+  {
+    title: "ImageToPDF – Online PDF Toolkit",
+    description:
+      "A modern, responsive web app to convert images into PDFs and perform 12 PDF operations (merge, split, compress, rotate, watermark, protect, page numbers, delete/organize pages, sign, OCR and more) with fully client-side processing — no files are uploaded to a server.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Vite", "pdf-lib", "PDF.js", "Tesseract.js"],
+    github: "https://github.com/Prince8031/image-to-pdf",
+    live: "https://image-to-pdf-cyan-phi.vercel.app",
+  },
+  {
+    title: "Prince Music Player",
+    description:
+      "A Spotify-inspired, responsive web-based music player that lets users upload and play their own audio files, with a clean, user-friendly interface and full playback controls.",
+    tech: ["HTML5", "CSS3", "JavaScript (Vanilla JS)"],
+    github: "https://github.com/Prince8031/Prince-Music-Player",
+    live: "https://prince-music-player.vercel.app",
+  },
+  {
     title: "Course Coverage Monitoring System",
     description:
       "A web-based academic monitoring application built with Google Apps Script, Google Sheets, and HTML/CSS/JavaScript to track syllabus progress, monitor teacher topic completion, and provide real-time dashboards for administrators, teachers, and students.",

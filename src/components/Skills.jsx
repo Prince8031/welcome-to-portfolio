@@ -12,17 +12,17 @@ const skillCategories = [
   {
     title: "Languages",
     icon: <Code2 size={22} />,
-    skills: ["C", "C++", "Java", "Python"],
+    skills: ["C", "C++", "Java", "Python", "TypeScript", "PHP"],
   },
   {
     title: "Web Technologies",
     icon: <Globe size={22} />,
-    skills: ["HTML", "CSS", "JavaScript", "React"],
+    skills: ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS", "Node.js", "Flask"],
   },
   {
     title: "Database",
     icon: <Database size={22} />,
-    skills: ["MySQL", "Firebase"],
+    skills: ["MySQL", "Firebase", "MongoDB"],
   },
   {
     title: "Core CS",
@@ -32,7 +32,7 @@ const skillCategories = [
   {
     title: "Tools",
     icon: <Wrench size={22} />,
-    skills: ["Git", "GitHub", "VS Code"],
+    skills: ["Git", "GitHub", "VS Code", "Vite"],
   },
 ];
 

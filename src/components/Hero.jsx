@@ -54,7 +54,7 @@ export function Hero() {
             Welcome to My Portfolio
           </div>
 
-          <h1 className="text-5xl font-black leading-[1.05] tracking-tight sm:text-2xl lg:text-3xl xl:text-4xl">
+          <h1 className="text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
             <span className="block">Hi, I'm</span>
             <span className="typewriter mt-3 block w-fit max-w-full text-gradient">
               Prince Kumar
@@ -82,8 +82,9 @@ export function Hero() {
             </a>
 
             <a
-              href="/PRINCE_KUMAR.pdf"
-              download
+              href="https://drive.google.com/uc?export=download&id=1YcAhxxjMfgfDoScG7WDHwkMym-o-gRS4"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-3 rounded-full border border-primary/70 px-7 py-4 text-lg font-semibold text-accent hover:bg-secondary transition "
             >
               <Download size={21} />
@@ -120,15 +121,15 @@ export function Hero() {
           </FloatingBadge>
 
           <FloatingBadge className="-right-2 top-10 sm:right-0 sm:top-12 lg:-right-8 lg:top-20">
-            🏆Certs <span className="font-supermercado text-primary">6+</span>
+            🏆Certs <span className="font-supermercado text-primary">17+</span>
           </FloatingBadge>
 
           <FloatingBadge className="-left-3 top-1/2 -translate-y-1/2 sm:-left-6 lg:-left-10">
-             🎓CGPA <span className="font-supermercado text-accent">7.01</span>
+             🎓CGPA <span className="font-supermercado text-accent">7.34</span>
           </FloatingBadge>
 
           <FloatingBadge className="bottom-3 right-0 sm:bottom-6 lg:-right-6 lg:bottom-10">
-           <span className="text-accent "> 13+ Projects</span>
+           <span className="text-accent "> 17+ Projects</span>
           </FloatingBadge>
 
           <div

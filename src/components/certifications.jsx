@@ -3,6 +3,72 @@ import { Section } from "./Section";
 
 const certifications = [
   {
+    title: "Technical Communication for Engineers",
+    issuer: "NPTEL",
+    year: "",
+    link: "https://drive.google.com/file/d/1kgzxdQArmSBsTCbEiOz8Q2G0gEKmrlGZ/view?usp=drivesdk",
+  },
+  {
+    title: "Introduction to Machine Learning",
+    issuer: "NPTEL — IIT Kharagpur",
+    year: "",
+    link: "https://drive.google.com/file/d/1VZzLzE1TJKRtGRSQo-wstbON_iSpmmvN/view?usp=drivesdk",
+  },
+  {
+    title: "SQL for Analytics & Engineering",
+    issuer: "HireSol",
+    year: "",
+    link: "https://drive.google.com/file/d/1LjfcTlSpUadPBNPpQKHJd_lzgJ8qP6Ta/view?usp=drivesdk",
+  },
+  {
+    title: "Git & GitHub for Engineering Teams",
+    issuer: "HireSol",
+    year: "",
+    link: "https://drive.google.com/file/d/1bPEJ1ydpwrxg1NZv-8WDQmgreSx7Snaj/view?usp=drivesdk",
+  },
+  {
+    title: "Backend API Engineering with Node.js",
+    issuer: "HireSol",
+    year: "",
+    link: "https://drive.google.com/file/d/19XV2AYzgf_UMdcxwgBfMEm5oPfojKByH/view?usp=drivesdk",
+  },
+  {
+    title: "CCNA: Introduction to Networks",
+    issuer: "Cisco Networking Academy",
+    year: "",
+    link: "https://drive.google.com/file/d/1Pg4OkSgwEB3WLPw_dZe7dqbjfvThvFsn/view?usp=drivesdk",
+  },
+  {
+    title: "CCNA: Enterprise Networking, Security, and Automation",
+    issuer: "Cisco Networking Academy",
+    year: "",
+    link: "https://drive.google.com/file/d/1R_-aTTa30zdjS4eFkHiawwS929eOkCtO/view?usp=drivesdk",
+  },
+  {
+    title: "Introduction to Modern AI",
+    issuer: "Cisco Networking Academy",
+    year: "",
+    link: "https://drive.google.com/file/d/1olRwne3l8_dNXR_iHvYbt6C5WaJLuVNM/view?usp=drivesdk",
+  },
+  {
+    title: "Introduction to Data Science",
+    issuer: "Cisco Networking Academy",
+    year: "",
+    link: "https://drive.google.com/file/d/1MTuwdVyzRPU9ymgAMt01xLbNUkPDxmqu/view?usp=drivesdk",
+  },
+  {
+    title: "Python Essentials 1",
+    issuer: "Cisco Networking Academy",
+    year: "",
+    link: "https://drive.google.com/file/d/1IeeXi4eaxW5HrO6LWO1Syzpzk4nzOR3g/view?usp=drivesdk",
+  },
+  {
+    title: "Python Essentials 2",
+    issuer: "Cisco Networking Academy",
+    year: "",
+    link: "https://drive.google.com/file/d/1R8G2c0hq_KwsKE-IhVXq3bwXDojclH3_/view?usp=drivesdk",
+  },
+  {
     title: "Data Base Management System",
     issuer: "NPTEL — IIT Kharagpur",
     year: "2026",

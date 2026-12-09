@@ -20,9 +20,9 @@ export function About() {
           </p>
 
           <div className="mt-6 grid grid-cols-3 gap-4 text-center">
-            <Stat n="13+" l="Projects" />
+            <Stat n="17+" l="Projects" />
             <Stat n="2+" l="Internships" />
-            <Stat n="6" l="Certifications" />
+            <Stat n="17" l="Certifications" />
           </div>
         </div>
 
@@ -30,7 +30,7 @@ export function About() {
           <Card
             icon={<GraduationCap />}
             title="Education"
-            body="B.Tech CSE, Govt. Engineering College Sheikhpura (2023–2027) · CGPA 7.01/10"
+            body="B.Tech CSE, Govt. Engineering College Sheikhpura (2023–2027) · CGPA 7.34/10"
           />
 
           <Card
